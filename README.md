@@ -16,7 +16,7 @@ Datan ska hanteras i funktionell stil: funktionerna tar emot data och returnerar
 
 ## Så går det till
 
-### 1. Klona repot och hämta båda grenarna
+### 1. Klona repot och hämta båda brancherna
 
 ```bash
 git clone https://github.com/chasacademy-sandra-larsson/u05-kodgranskning-todolist.git
@@ -25,7 +25,7 @@ git checkout feature
 git checkout main
 ```
 
-`git checkout feature` hämtar grenen `feature` till din dator. Utan det steget följer den inte med när du pushar.
+`git checkout feature` hämtar branchen `feature` till din dator. Utan det steget följer den inte med när du pushar.
 
 ### 2. Skapa ett eget, tomt repo på GitHub
 
@@ -44,7 +44,7 @@ git remote set-url origin https://github.com/<ditt-användarnamn>/u05-kodgranskn
 git push -u origin main feature
 ```
 
-Kontrollera på GitHub att både `main` och `feature` finns i ditt repo. Grenväljaren finns uppe till vänster.
+Kontrollera på GitHub att både `main` och `feature` finns i ditt repo. Branchväljaren finns uppe till vänster.
 
 ### 4. Bjud in mig
 
@@ -81,16 +81,6 @@ Testa allt som appen ska kunna göra, enligt listan ovan.
 ### 9. Lämna in
 
 Lämna in länken till ditt repo i Canvas senast **fredag 11 december kl. 23.59**.
-
-## Om något går fel
-
-| Felet                                                  | Det beror på                                | Gör så här                                                         |
-| ------------------------------------------------------ | ------------------------------------------- | ------------------------------------------------------------------ |
-| `src refspec feature does not match any` när du pushar | Du har inte hämtat `feature` (steg 1)       | `git checkout feature`, `git checkout main` och pusha igen         |
-| `rejected … fetch first` när du pushar                 | Repot du skapade var inte tomt              | Skapa ett nytt repo utan README och kör steg 3 igen                |
-| `Repository not found`                                 | Fel adress i `git remote set-url`           | Kopiera adressen från ditt repo på GitHub (gröna knappen **Code**) |
-| _There isn't anything to compare_                      | `feature` finns inte i ditt repo            | Pusha `feature`: `git push -u origin feature`                      |
-| Base repository är `chasacademy-sandra-larsson/…`      | Du har skapat pull requesten från mitt repo | Stäng den och skapa en ny från ditt eget repo                      |
 
 ## Checklista inför kodgranskning
 
