@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todolist</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Todolist</h1>
+
+      <form id="todo-form">
+        <label for="todo-input">Ny uppgift</label>
+        <input id="todo-input" type="text" autocomplete="off" required />
+        <button type="submit">Lägg till</button>
+      </form>
+
+      <div class="filters">
+        <button type="button" id="filter-all" class="active">Alla</button>
+        <button type="button" id="filter-active">Kvar</button>
+        <button type="button" id="filter-done">Klara</button>
+      </div>
+
+      <ul id="todo-list"></ul>
+      <p id="todo-count"></p>
+      <p id="todo-latest"></p>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
